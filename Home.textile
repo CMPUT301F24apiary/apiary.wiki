@@ -1,4 +1,4 @@
-**Welcome to the apiary wiki!**
+***Welcome to the apiary wiki!***
 
 *Team members:* 
 * Aleena Chaudhary - aleena467
@@ -7,7 +7,7 @@
 * Vidhi Patel - kxiovi
 * Zach Irving - Z-irving
 
-*Project Part 2 Deliverables: *
+*Project Part 2 Deliverables:*
 
 
 
