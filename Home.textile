@@ -9,6 +9,7 @@
 
 *Project Part 2 Deliverables:*
 * "Project Board":https://github.com/orgs/CMPUT301F24apiary/projects/1
+* "User Interface Mockups":https://github.com/CMPUT301F24apiary/apiary/wiki/User-Interface-Mockups
 
 
 
